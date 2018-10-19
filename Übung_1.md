@@ -3,13 +3,24 @@
 Our first task was to create a overview of all UML Diagrams.
 ![Aufgabe_1](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/exercises/A1.png)
 
+________________________________________________________________________________________________________________
+
 The second one was to create a simple class diagram for given Java code.
 ![Aufgabe_2](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/exercises/A2.png)
+
+_________________________________________________________________________________________________________________
 
 The same task for exercise three.
 ![Aufgabe_3](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/exercises/A3.png)
 
+__________________________________________________________________________________________________________________
+
 We worked together on these three tasks to create one final solution. 
+The link to the git repository with this pictures in it:
+[https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/exercises](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/exercises)
+
+___________________________________________________________________________________________________________________
+
 On the now following exercies four and five we worked based on a GitHub Issue. 
 The links to this Issues and the links for their solutions:
 
