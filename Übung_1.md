@@ -1,6 +1,6 @@
 # Welcome to our wiki page for the first exercise 
 
-Our first task was to create a overview of all UML Diagrams.
+Our first task was to create an overview of all UML Diagrams.
 ![Aufgabe_1](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/exercises/A1.png)
 
 ________________________________________________________________________________________________________________
@@ -21,7 +21,7 @@ The link to the git repository with this pictures in it:
 
 ___________________________________________________________________________________________________________________
 
-On the now following exercies four and five we worked based on a GitHub Issue. 
+On the now following exercises four and five we worked based on a GitHub Issue. 
 The links to this Issues and the links for their solutions:
 
 Issue - Exercise 4:
@@ -37,4 +37,3 @@ Issue - Exercise 5:
 
 Solution - Exercise 5:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/objektdiagramm)
-
