@@ -35,14 +35,14 @@ Task 6:
 Task 7:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_2/Aufgabe_7](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_2/Aufgabe_7)
 
-![Aufgabe 7](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_2/Aufgabe_7/Aufgabe_7.png)
+![https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/UML/Uebung_2/Aufgabe_7/Aufgabe_7.png](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/UML/Uebung_2/Aufgabe_7/Aufgabe_7.png)
 
 -----------------------------------------------------------------------------------------------------------------------
 
 Task 8:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_2/Aufgabe_8](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_2/Aufgabe_8)
 
-![Aufgabe 8](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_2/Aufgabe_8/Aufgabe_8.png)
+![https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/UML/Uebung_2/Aufgabe_8/Aufgabe_8.png](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/UML/Uebung_2/Aufgabe_8/Aufgabe_8.png)
 
 -----------------------------------------------------------------------------------------------------------------------
 
