@@ -28,11 +28,12 @@ Issue - Exercise 4:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/1#issue-371509211](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/1#issue-371509211)
 
 Solution - Exercise 4:
-![Adresse](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Adresse.png)
-![Kunde](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Kunde.png)
-![Privatkunde](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Privatkunde.png)
-![Geschaeftskunde](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Geschaeftskunde.png)
-![Konto](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Konto.png)
+
+![Adresse](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Adresse.png)
+![Kunde](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Kunde.png)
+![Privatkunde](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Privatkunde.png)
+![Geschaeftskunde](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Geschaeftskunde.png)
+![Konto](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Konto.png)
 
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src)
 
@@ -45,5 +46,5 @@ Issue - Exercise 5:
 
 Solution - Exercise 5:
 
-![Objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png)
+![Objektdiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png)
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/objektdiagramm)
