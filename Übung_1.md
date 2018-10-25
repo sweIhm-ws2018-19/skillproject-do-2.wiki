@@ -28,9 +28,15 @@ Issue - Exercise 4:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/1#issue-371509211](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/1#issue-371509211)
 
 Solution - Exercise 4:
-[https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/konten/src](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src)
+![Adresse](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Adresse.png)
+![Kunde](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Kunde.png)
+![Privatkunde](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Privatkunde.png)
+![Geschaeftskunde](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Geschaeftskunde.png)
+![Konto](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src/Konto.png)
 
-******JAVA CODE in ein txt File zusammengefasst******
+[https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src)
+
+
 
 _______________________________________________________________________________________________________________________
 
@@ -38,4 +44,6 @@ Issue - Exercise 5:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/2#issue-371511079](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/2#issue-371511079)
 
 Solution - Exercise 5:
+
+![Objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png)
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/objektdiagramm)
