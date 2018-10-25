@@ -30,6 +30,8 @@ Issue - Exercise 4:
 Solution - Exercise 4:
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/konten/src](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/konten/src)
 
+******JAVA CODE in ein txt File zusammengefasst******
+
 _______________________________________________________________________________________________________________________
 
 Issue - Exercise 5:
