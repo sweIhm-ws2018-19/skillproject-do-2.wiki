@@ -34,17 +34,23 @@ Solution - Exercise 4:
 
 <img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Adresse.png" alt="alt text" width="500" height="300">
 
+-------------------------------------------------------------------------------------------------------------------------
 
 <img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Kunde.png" alt="alt text" width="500" height="300">
 
+-------------------------------------------------------------------------------------------------------------------------
 
-<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Privatkunde.png" alt="alt text" width="500" height="300">
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Privatkunde.png" alt="alt text" width="600" height="300">
 
+-------------------------------------------------------------------------------------------------------------------------
 
-<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Geschaeftskunde.png" alt="alt text" width="500" height="300">
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Geschaeftskunde.png" alt="alt text" width="500" height="250">
 
+-------------------------------------------------------------------------------------------------------------------------
 
-<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Konto.png" alt="alt text" width="500" height="300">
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Konto.png" alt="alt text" width="400" height="300">
+
+-------------------------------------------------------------------------------------------------------------------------
 
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src)
 
@@ -57,7 +63,8 @@ Issue - Exercise 5:
 
 Solution - Exercise 5:
 
-<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png" alt="alt text" width="500" height="300">
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png" alt="alt text" width="500" height="400">
+
 
 
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/objektdiagramm)
