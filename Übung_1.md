@@ -1,18 +1,21 @@
 # Welcome to our wiki page for the first exercise 
 
 Our first task was to create an overview of all UML Diagrams.
-![Aufgabe_1](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/exercises/A1.png)
 
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/exercises/A1.png" alt="alt text" width="500" height="300">
 ________________________________________________________________________________________________________________
 
 The second one was to create a simple class diagram for given Java code.
-![Aufgabe_2](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/exercises/A2.png)
 
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/exercises/A2.png" alt="alt text" width="300" height="500">
 _________________________________________________________________________________________________________________
 
 The same task for exercise three.
-![Aufgabe_3](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/exercises/A3.png)
 
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/exercises/A3.png" alt="alt text" width="500" height="300">
 __________________________________________________________________________________________________________________
 
 We worked together on these three tasks to create one final solution. 
@@ -29,11 +32,19 @@ Issue - Exercise 4:
 
 Solution - Exercise 4:
 
-![Adresse](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Adresse.png)
-![Kunde](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Kunde.png)
-![Privatkunde](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Privatkunde.png)
-![Geschaeftskunde](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Geschaeftskunde.png)
-![Konto](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Konto.png)
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Adresse.png" alt="alt text" width="500" height="300">
+
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Kunde.png" alt="alt text" width="500" height="300">
+
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Privatkunde.png" alt="alt text" width="500" height="300">
+
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Geschaeftskunde.png" alt="alt text" width="500" height="300">
+
+
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/konten/src/Konto.png" alt="alt text" width="500" height="300">
 
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/konten/src)
 
@@ -46,5 +57,7 @@ Issue - Exercise 5:
 
 Solution - Exercise 5:
 
-![Objektdiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png)
+<img src="https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/UML/Uebung_1/objektdiagramm/Objektdiagramm.png" alt="alt text" width="500" height="300">
+
+
 [https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/objektdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/UML/Uebung_1/objektdiagramm)
