@@ -2,3 +2,16 @@ Hallo zusammen,
 
 diese Wiki-Seite wird unsere erste Alexa-Skill Idee wiederspiegeln. Diesen Skill werden wir über die Dauer eines Semesters in Softwareengineering zum Leben erwecken. 
 
+**Der Barkeeper**
+
+Unser Skill umfasst sie Funktionalitäten eines mobilen Barkeepers, welcher jeden einzelnen Drink zu einem Hochgenuss werden lässt. 
+Die möglichen Eingaben umfassen:
+* Das Anfragen eines Rezeptes über den genauen Namen des Drinks (bspw. Gin-Tonic)
+* Das Fragen nach einem Vorschlag 
+* Das Eingeben eigener Drinks 
+* Einen perönlichen Favoriten festlegen
+
+Die Rezepte werden in einzelne Schritte unterteilt, welche man unter anderem auch skippen oder wiederholen kann. 
+
+Vorschläge werden auf Eingabe einer Geschmacksrichtung sowie möglichen zusätzlichen Inhalten ermittelt. Aus der Liste der möglichen Vorschläge wird anschließend einer ausgewählt. Dieser kann jedoch auch verworfen werden und dem User wird der nächste Vorschlag dargeboten. (Bspw. Geschmacksrichtung = "süß"/"bitter"/"keine Angabe", weitere Bestandteile = "Vodka"/"Gin"/"Limetten"/..)
+ 
