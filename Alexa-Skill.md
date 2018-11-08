@@ -77,3 +77,5 @@ Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-d
 
 --------------------------------------------------------------------------------------------------------------------------
  
+**Der Link zu den Files:**
+[https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_0](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_0)
