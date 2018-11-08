@@ -9,7 +9,6 @@ Zusammenfassung 07.11.2018
 
 - Besprechung der weiteren Vorgehensweise 
 - Festlegung der Arbeitsaufteilung
-
 - Erarbeiten von Anwendungsfallbeschreibungen- und diagrammen.
 - Klärung des Arbeitsauftrages (nur Systemanwendungsfälle sind zu behandeln - keine Geschäftsanwendungsfälle)
 
