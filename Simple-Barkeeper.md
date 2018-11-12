@@ -45,28 +45,18 @@ Es ist noch kein Prototyp vorhanden.
 Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13)
 
 --------------------------------------------------------------------------------------------------------------------------
- 
-**Anwendungsfälle**:
-* Begrüßung
-* Drink eingeben
-* Drink löschen
-* Favorit festlegen
-* Favorit abrufen
-* Zutaten abfragen
-* Drink vorschlagen
-  * nach Zutat
-  * nach Geschmack
-  * nach Alkoholgehalt
-* Hilfe verlangen
-* Nächster Drink??
-* Barkeeper schließen
-
 
 **Beschreibung der Anwendungsfälle**:
+
+[Anwendungsfallbeschreibung](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_0/Anwendungsfall_Beschreibungen.docx)
+
+**Bilder der Tabellen**
 
 Link zum zugehörigen Issue: [Issue - Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/15)
 
 **Anwendungsfalldiagramm**:
+
+![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_0/Anwendungsfaelle_Barkeeper.png)
 
 Link zum zugehörigen Issue: [Issue - Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/14)
 
