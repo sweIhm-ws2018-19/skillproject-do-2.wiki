@@ -40,7 +40,7 @@ Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-d
 In dieser frühen Phase des Projekts werden wir, mit Hilfe von www.getstoryline.com, vorerst einen Prototyp unseres Skills erstellen. Dieser Prototyp wird die komplette Funktionalität des Skills widerspiegeln.
 Es ist noch kein Prototyp vorhanden.
 
--- [Prototyp](https://i.kym-cdn.com/entries/icons/original/000/007/423/RageFace.jpg) --
+-- [Prototyp](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44) --
 
 Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13)
 
