@@ -47,11 +47,20 @@ Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018
 --------------------------------------------------------------------------------------------------------------------------
  
 **Anwendungsfälle**:
-* .
-* .
-* .
-* .
-* .
+* Begrüßung
+* Drink eingeben
+* Drink löschen
+* Favorit festlegen
+* Favorit abrufen
+* Zutaten abfragen
+* Drink vorschlagen
+  * nach Zutat
+  * nach Geschmack
+  * nach Alkoholgehalt
+* Hilfe verlangen
+* Nächster Drink??
+* Barkeeper schließen
+
 
 **Beschreibung der Anwendungsfälle**:
 
