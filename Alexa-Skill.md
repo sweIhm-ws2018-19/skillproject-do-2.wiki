@@ -7,10 +7,13 @@ Mit diesem Skill kann man:
 * Einen eigenen Drink erstellen und eingeben
 * Eigene Drinks löschen
 * Einen persönlichen Favoriten festlegen
+* Den persönlichen Favoriten abfragen 
 * Namentlich nach einem bestimmten Getränk fragen
 * Sich ein Getränk anhand einer Eigenschaft vorschlagen lassen (z.B. Geschmacksrichtung - süß)
 * Sich ein Getränk anhand einer Referenz-Zutat vorschlagen lassen (z.B. Vodka)
-* Sich zufällig, jedoch basierend auf Uhrzeit und Präverenz bzgl. Alkohol, ein Getränk vorschlagen lassen. 
+* Sich zufällig, jedoch basierend auf der Präverenz bzgl. Alkohol, ein Getränk vorschlagen lassen. 
+
+Bei allen Funktionen, welche einen Vorschlag ausgeben wird die Uhrzeit beachtet. Morgens greift der Skill eher zu Tee oder Kaffe, je später es wird, desto mehr alkoholhaltige Getränke werden der Liste der Vorschläge hinzugefügt.
 
 Basierend auf diesen Funktionalitäten ein paar Beispiele:
 
