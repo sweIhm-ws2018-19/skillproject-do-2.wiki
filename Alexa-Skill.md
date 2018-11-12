@@ -33,7 +33,7 @@ Basierend auf diesen Funktionalitäten ein paar Beispiele:
 
    Mögliche Eingabe: **Bier - 500ml, Limo - 0ml**
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
+Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -42,7 +42,7 @@ Es ist noch kein Prototyp vorhanden.
 
 -- [Prototyp](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44) --
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13)
+Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13)
 
 --------------------------------------------------------------------------------------------------------------------------
  
@@ -55,31 +55,31 @@ Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-d
 
 **Beschreibung der Anwendungsfälle**:
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/15](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/15)
+Link zum zugehörigen Issue: [Issue - Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/15)
 
 **Anwendungsfalldiagramm**:
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/14](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/14)
+Link zum zugehörigen Issue: [Issue - Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/14)
 
 --------------------------------------------------------------------------------------------------------------------------
  
 **Product Backlog**:
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/16](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/16)
+Link zum zugehörigen Issue: [Issue - Product Backlog](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/16)
 
 --------------------------------------------------------------------------------------------------------------------------
 
 **User Stories**:
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/17](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/17)
+Link zum zugehörigen Issue: [Issue - User Stories](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/17)
 
 --------------------------------------------------------------------------------------------------------------------------
  
 **Fachklassenmodell**:
 
-Link zum zugehörigen Issue: [https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/18](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/18)
+Link zum zugehörigen Issue: [Issue - Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/18)
 
 --------------------------------------------------------------------------------------------------------------------------
  
 **Der Link zu den Files:**
-[https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_0](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_0)
+[Repository - Sprint 0](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_0)
