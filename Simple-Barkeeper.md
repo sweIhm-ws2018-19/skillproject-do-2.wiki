@@ -1,21 +1,26 @@
 # **The simple Barkeeper**
+-------------------------------------------------------------------------------------------------------------------------
+**Systemidee**
 
-Das Wichtigste zuerst: 
+Der Simple Barkeeper...
 
-Mit diesem Skill kann man:
+Sie möchten einen Drink, wissen aber nicht welchen? Sie können sich frühmorgens nicht entscheidne ob Kaffee oder Tee? 
+Ihnen fällt manchmal einfach nicht mehr ihr eigener Lieblingsdrink ein? 
 
-* Einen eigenen Drink erstellen und eingeben
-* Eigene Drinks löschen
-* Einen persönlichen Favoriten festlegen
-* Den persönlichen Favoriten abfragen 
-* Namentlich nach einem bestimmten Getränk fragen
-* Sich ein Getränk anhand einer Eigenschaft vorschlagen lassen (z.B. Geschmacksrichtung - süß)
-* Sich ein Getränk anhand einer Referenz-Zutat vorschlagen lassen (z.B. Vodka)
-* Sich zufällig, jedoch basierend auf der Präverenz bzgl. Alkohol, ein Getränk vorschlagen lassen. 
+Der Simple Barkeeper verkörpert die Lösung all dieser Probleme!
 
-Bei allen Funktionen, welche einen Vorschlag ausgeben wird die Uhrzeit beachtet. Morgens greift der Skill eher zu Tee oder Kaffe, je später es wird, desto mehr alkoholhaltige Getränke werden der Liste der Vorschläge hinzugefügt.
+Alexa simuliert hierbei einen Barkeeper, welcher Ihnen, unter Beachtung der Uhrzeit, sowie Ihren persönlichen Wünschen, einen Drink vorschlägt und Ihnen eben für jenen Drink die nötigen Zutaten auflistet. 
+Ihnen gefällt ein Drink nicht? Kein Problem.. Alexa bietet Ihnen aus einer Liste, zugeschnitten an Ihre Anfrage, nur einen Vorschlag. Wenn Ihnen dieser nicht gefällt fragen Sie einfach nach dem nächsten!
 
-Basierend auf diesen Funktionalitäten ein paar Beispiele:
+Des Weiteren können Sie eigene Drinks eingeben und abspeichern, aus der Vielzahl der Drinks ihren Liebsten wählen und diesen zu jeder Zeit sofort abrufen und zu guter Letzt auch namentlich nach einem ganz bestimmten Drink fragen. Wenn ihn Alexa kennt, dann wird sie den Drink wiedergeben.
+
+Um sie jedoch vor dem totalen Alkoholrausch durch die Faszination dieses Skills zu bewahren, greift Alexa morgens eher auf "weiche" Getränke und steigert den Alkoholwert erst gegen Abend, außer sie wünschen anderes ;)
+
+Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
+
+-------------------------------------------------------------------------------------------------------------------------
+
+Basierend auf diesen Funktionalitäten ein paar **Beispiele**:
 
 1. Ich suche nach einem Drink welcher in die **süßliche** Richtung geht und **Vodka** enthält
 
@@ -32,8 +37,6 @@ Basierend auf diesen Funktionalitäten ein paar Beispiele:
 4. Ich habe das ultimative "Rezept" für Radler gefunden und möchte dies abspeichern:
 
    Mögliche Eingabe: **Bier - 500ml, Limo - 0ml**
-
-Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
 
 -------------------------------------------------------------------------------------------------------------------------
 
