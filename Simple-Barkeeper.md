@@ -16,8 +16,22 @@ Des Weiteren können Sie eigene Drinks eingeben und abspeichern, aus der Vielzah
 
 Um sie jedoch vor dem totalen Alkoholrausch durch die Faszination dieses Skills zu bewahren, greift Alexa morgens eher auf "weiche" Getränke und steigert den Alkoholwert erst gegen Abend, außer sie wünschen anderes ;)
 
-Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
 
+**Zusammenfassend - und diesmal auch ganz ernst:**
+
+Im Rahmen der Lehrveranstaltung Softwareengineering 1 entwicklen wir einen eigenen Alexa-Skill. Die Funktionen unseres Skills orientieren sich sehr stark an denen eines Barkeepers. Da wir selbst schon oft die Situation erlebt haben, uns nicht entscheiden konnten was wir trinken sollten oder gar einfach mal etwas Neues probieren wollten und dies auf möglichst simple Art und Weise, ohne viel Gesuche im Internet, bot sich diese Gelegenheit einfach nur im perfektem Sinne an. Die Suche nach einem passenden Drink oder die Entscheidung, welcher es werden soll, soll von unserem Skill erleichtert oder gar völlig abgenommen werden. 
+
+Die Funktionalitäten umfassen im Genauen:
+* Einen eigenen Drink erstellen und eingeben
+* Eigene Drinks löschen
+* Einen persönlichen Favoriten festlegen
+* Den persönlichen Favoriten abfragen 
+* Namentlich nach einem bestimmten Getränk fragen
+* Sich ein Getränk anhand einer Eigenschaft vorschlagen lassen (z.B. Geschmacksrichtung - süß)
+* Sich ein Getränk anhand einer Referenz-Zutat vorschlagen lassen (z.B. Vodka)
+* Sich zufällig, jedoch basierend auf der Präverenz bzgl. Alkohol, ein Getränk vorschlagen lassen.
+
+Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
 -------------------------------------------------------------------------------------------------------------------------
 
 Basierend auf diesen Funktionalitäten ein paar **Beispiele**:
