@@ -1,4 +1,4 @@
-* [Home](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Home)
+* [Home](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Skill_Home)
   * [Sprints](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprints)
     * [Sprint 0](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprint_0)
     * [Sprint 1](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprint_1)
