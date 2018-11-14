@@ -8,7 +8,7 @@ Die Funktionalitäten umfassen im Genauen:
 * Einen persönlichen Favoriten festlegen
 * Den persönlichen Favoriten abfragen 
 * Namentlich nach einem bestimmten Getränk fragen
-* Sich einen Drink vorschlagen lassen - immer basierend auf der Frage des Alkohols und, wenn gewünscht..
+* Sich einen Drink vorschlagen lassen - immer basierend auf der Uhrzeit, der Frage des Alkohols und, wenn gewünscht..
   * einer Zutat
   * einer Geschmacksrichtung
 
