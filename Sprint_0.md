@@ -1,27 +1,8 @@
 # **The simple Barkeeper**
 
-**Systemidee**
+In dieser frühen Phase des Projekts haben wir, mit Hilfe von www.getstoryline.com, vorerst einen Prototyp unseres Skills erstellt. Dieser Prototyp spiegelt die Funktionalität des Skills wider.
 
-Im Rahmen der Lehrveranstaltung Softwareengineering 1 entwicklen wir einen eigenen Alexa-Skill. Die Funktionen unseres Skills orientieren sich sehr stark an denen eines Barkeepers. Da wir selbst schon oft die Situation erlebt haben, uns nicht entscheiden können, was wir trinken sollen oder gar einfach mal etwas neues probieren wollten und dies auf möglichst simple Art und Weise, ohne viel Gesuche im Internet, bot sich diese Gelegenheit einfach nur im perfekten Sinne an. Die Suche nach einem passenden Drink oder die Entscheidung, welcher es werden soll, soll von unserem Skill erleichtert oder gar völlig abgenommen werden. 
-
-Die Funktionalitäten umfassen im Genauen:
-* Einen eigenen Drink erstellen und eingeben
-* Drinks löschen
-* Einen persönlichen Favoriten festlegen
-* Den persönlichen Favoriten abfragen 
-* Namentlich nach einem bestimmten Getränk fragen
-* Sich einen Drink vorschlagen lassen - immer basierend auf der Frage des Alkohols und, wenn gewünscht..
-  * einer Zutat
-  * einer Geschmacksrichtung
-
-Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
-
--------------------------------------------------------------------------------------------------------------------------
-
-In dieser frühen Phase des Projekts werden wir, mit Hilfe von www.getstoryline.com, vorerst einen Prototyp unseres Skills erstellen. Dieser Prototyp wird die komplette Funktionalität des Skills widerspiegeln.
-Es ist noch kein Prototyp vorhanden.
-
--- [Prototyp](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44) --
+-- [Prototyp - Link](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44) --
 
 ![Prototyp](https://user-images.githubusercontent.com/38068315/48468151-5be70e00-e7eb-11e8-8052-e0fd87f9e34a.png)
 
