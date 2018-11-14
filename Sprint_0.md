@@ -33,7 +33,7 @@ Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018
 
 [Anwendungsfallbeschreibung](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_0/Anwendungsfall_Beschreibungen.docx)
 
-**Bilder der Tabellen**
+**Abbildungen der Tabellen finden Sie am Ende der Seite**
 
 Link zum zugehörigen Issue: [Issue - Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/15)
 
@@ -47,6 +47,8 @@ Link zum zugehörigen Issue: [Issue - Anwendungsfalldiagramm](https://github.com
  
 **Product Backlog**:
 
+![Product Backlog](https://user-images.githubusercontent.com/38068315/48469519-63a8b180-e7ef-11e8-93a1-d0a78388137c.png)
+
 Link zum zugehörigen Issue: [Issue - Product Backlog](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/16)
 
 --------------------------------------------------------------------------------------------------------------------------
@@ -58,6 +60,8 @@ Link zum zugehörigen Issue: [Issue - User Stories](https://github.com/sweIhm-ws
 --------------------------------------------------------------------------------------------------------------------------
  
 **Fachklassenmodell**:
+
+![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_0/Fachklassenmodell.png)
 
 Link zum zugehörigen Issue: [Issue - Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/18)
 
@@ -85,4 +89,18 @@ Basierend auf diesen Funktionalitäten ein paar **Beispiele**:
 4. Ich habe das ultimative "Rezept" für Radler gefunden und möchte dies abspeichern:
 
    Mögliche Eingabe: **Bier - 500ml, Limo - 0ml**
+
+--------------------------------------------------------------------------------------------------------------------------
+**Bilder der Tabellen**
+
+![Begrüßung](https://user-images.githubusercontent.com/32230968/48427326-cacf5300-e768-11e8-97d6-7d94e91b3d1b.png)
+![Drink eingeben](https://user-images.githubusercontent.com/32230968/48427369-dfabe680-e768-11e8-9eb8-2a3e29419476.png)
+![Drink löschen](https://user-images.githubusercontent.com/32230968/48427397-ec303f00-e768-11e8-9e36-27668b1ef321.png)
+![Favorit festlegen](https://user-images.githubusercontent.com/32230968/48427423-f81c0100-e768-11e8-9fff-3c954100c274.png)
+![Favorit abrufen](https://user-images.githubusercontent.com/32230968/48427445-036f2c80-e769-11e8-95d9-525d5dc6d80c.png)
+![Zutaten abfragen](https://user-images.githubusercontent.com/32230968/48427458-0b2ed100-e769-11e8-93c6-427e3aa44ac8.png)
+![Drink vorschlagen](https://user-images.githubusercontent.com/32230968/48427866-0d455f80-e76a-11e8-813f-0dccc94988ec.png)
+![Hilfe verlangen](https://user-images.githubusercontent.com/32230968/48427524-331e3480-e769-11e8-9028-bb8b00a85a90.png)
+![Barkeeper schließen](https://user-images.githubusercontent.com/32230968/48427659-85f7ec00-e769-11e8-950f-966af64e8150.png)
+
 
