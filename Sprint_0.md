@@ -13,6 +13,16 @@ Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018
 Der Link zum zugehörigen Project (und dem Product Backlog):
 [Project - Link](https://github.com/sweIhm-ws2018-19/skillproject-do-2/projects/1)
 
+
+--------------------------------------------------------------------------------------------------------------------------
+
+**Anwendungsfalldiagramm**:
+
+![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_0/Anwendungsfaelle_Barkeeper.png)
+
+Link zum zugehörigen Issue: [Issue - Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/14)
+
+
 --------------------------------------------------------------------------------------------------------------------------
 
 
@@ -31,15 +41,6 @@ Der Link zum zugehörigen Project (und dem Product Backlog):
 ![Barkeeper schließen](https://user-images.githubusercontent.com/32230968/48427659-85f7ec00-e769-11e8-950f-966af64e8150.png)
 
 Link zum zugehörigen Issue: [Issue - Anwendungsfälle](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/15)
-
-
---------------------------------------------------------------------------------------------------------------------------
-
-**Anwendungsfalldiagramm**:
-
-![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_0/Anwendungsfaelle_Barkeeper.png)
-
-Link zum zugehörigen Issue: [Issue - Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/14)
 
 --------------------------------------------------------------------------------------------------------------------------
 
