@@ -15,25 +15,6 @@ Die Funktionalitäten umfassen im Genauen:
   * einer Geschmacksrichtung
 
 Link zum zugehörigen Issue: [Issue - Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/12)
--------------------------------------------------------------------------------------------------------------------------
-
-Basierend auf diesen Funktionalitäten ein paar **Beispiele**:
-
-1. Ich suche nach einem Drink welcher in die **süßliche** Richtung geht und **Vodka** enthält
-
-   Möglicher Vorschlag von Alexa:   **Vodka-O**
-
-2. Ich kann mich **früh morgens** nicht zwischen Tee, Heißer Schokolade und Kaffee entscheiden (alle Getränke **alkoholfrei**) 
-
-   Möglicher Vorschlag von Alexa:   **Kaffee**
-
-3. Ich möchte wissen, was der Drink Gin-Tonic beinhaltet
-
-   Antwort von Alexa (sofern Drink vorhanden):   **Gin - 4cl, Tonic - 200ml**
-
-4. Ich habe das ultimative "Rezept" für Radler gefunden und möchte dies abspeichern:
-
-   Mögliche Eingabe: **Bier - 500ml, Limo - 0ml**
 
 -------------------------------------------------------------------------------------------------------------------------
 
@@ -41,6 +22,8 @@ In dieser frühen Phase des Projekts werden wir, mit Hilfe von www.getstoryline.
 Es ist noch kein Prototyp vorhanden.
 
 -- [Prototyp](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44) --
+
+![Prototyp](https://user-images.githubusercontent.com/38068315/48468151-5be70e00-e7eb-11e8-8052-e0fd87f9e34a.png)
 
 Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13)
 
@@ -82,3 +65,24 @@ Link zum zugehörigen Issue: [Issue - Fachklassenmodell](https://github.com/sweI
  
 **Der Link zu den Files:**
 [Repository - Sprint 0](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_0)
+
+-------------------------------------------------------------------------------------------------------------------------
+
+Basierend auf diesen Funktionalitäten ein paar **Beispiele**:
+
+1. Ich suche nach einem Drink welcher in die **süßliche** Richtung geht und **Vodka** enthält
+
+   Möglicher Vorschlag von Alexa:   **Vodka-O**
+
+2. Ich kann mich **früh morgens** nicht zwischen Tee, Heißer Schokolade und Kaffee entscheiden (alle Getränke **alkoholfrei**) 
+
+   Möglicher Vorschlag von Alexa:   **Kaffee**
+
+3. Ich möchte wissen, was der Drink Gin-Tonic beinhaltet
+
+   Antwort von Alexa (sofern Drink vorhanden):   **Gin - 4cl, Tonic - 200ml**
+
+4. Ich habe das ultimative "Rezept" für Radler gefunden und möchte dies abspeichern:
+
+   Mögliche Eingabe: **Bier - 500ml, Limo - 0ml**
+
