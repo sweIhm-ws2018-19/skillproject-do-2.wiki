@@ -59,7 +59,7 @@ Link zum zugehörigen Issue: [Issue - Anwendungsfalldiagramm](https://github.com
  
 **Product Backlog**:
 
-![Product Backlog](https://user-images.githubusercontent.com/38068315/48469519-63a8b180-e7ef-11e8-93a1-d0a78388137c.png)
+![Product Backlog](https://user-images.githubusercontent.com/38068315/48489620-c1ef8780-e823-11e8-807d-3c4793038762.png)
 
 Link zum zugehörigen Issue: [Issue - Product Backlog](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/16)
 
