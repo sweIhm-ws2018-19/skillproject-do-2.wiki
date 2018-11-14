@@ -2,13 +2,19 @@
 
 In dieser frühen Phase des Projekts haben wir, mit Hilfe von www.getstoryline.com, vorerst einen Prototyp unseres Skills erstellt. Dieser Prototyp spiegelt die Funktionalität des Skills wider.
 
--- [Prototyp - Link](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44) --
+[Prototyp - Link](https://getstoryline.com/shared/projects/3390860d58463ab4e42dd492bfbf4e3c5f655c44)
 
 ![Prototyp](https://user-images.githubusercontent.com/38068315/48468151-5be70e00-e7eb-11e8-8052-e0fd87f9e34a.png)
 
 Link zum zugehörigen Issue: [Issue - Prototyp](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/13)
 
 --------------------------------------------------------------------------------------------------------------------------
+
+Der Link zum zugehörigen Project (und dem Product Backlog):
+[Project - Link](https://github.com/sweIhm-ws2018-19/skillproject-do-2/projects/1)
+
+--------------------------------------------------------------------------------------------------------------------------
+
 
 **Beschreibung der Anwendungsfälle**:
 
