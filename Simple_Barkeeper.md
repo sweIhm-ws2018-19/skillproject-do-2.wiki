@@ -1,1 +1,7 @@
-Hier alles bzgl des Skills.
+* [Home](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Home)
+  * [Installation](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Werbung)
+  * [Usage](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprints)
+    * [Tutorial mode](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprint 0)
+    * [Init mode](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprint 1)
+    * [Command line modifiers](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Sprint 2)
+  * [Roadmap](https://github.com/swelhm-ws2018-19/skillproject-do-2/wiki/Daily_Scrum)
