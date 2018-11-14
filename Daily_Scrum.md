@@ -44,6 +44,7 @@ Zusammenfassung 12.11.2018
 - Überarbeitung des Prototyps
 - Testen des Prototyps
 - Systemidee überarbeitet
+- Erstellung mehrerer Logos
 
 Zusammenfassung 13.11.2018
 
@@ -59,4 +60,5 @@ Zusammenfassung 14.11.2018
 - Neue Sidebar für das Wiki
 - Neue Aufteilungen im Wiki
 - Änderungen am Project/Product Backlog - Prio hinzugefügt
-- 
+- Kleine Änderungen an der Systemidee (Formulierung)
+- Einfügen des Logos zur Systemidee
