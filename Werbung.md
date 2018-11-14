@@ -14,4 +14,4 @@ Des Weiteren können Sie eigene Drinks eingeben und abspeichern, aus der Vielzah
 
 Um sie jedoch vor dem totalen Alkoholrausch durch die Faszination dieses Skills zu bewahren, greift Alexa morgens eher auf "weiche" Getränke und steigert den Alkoholwert erst gegen Abend, außer sie wünschen anderes ;)
 
-**Werbung**
+**Nicht ernstzunehmende Werbung**
