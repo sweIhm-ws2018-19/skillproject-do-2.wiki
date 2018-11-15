@@ -1,4 +1,4 @@
-# **The simple Barkeeper**
+# **Simple Barkeeper**
 
 In dieser frühen Phase des Projekts haben wir, mit Hilfe von www.getstoryline.com, vorerst einen Prototyp unseres Skills erstellt. Dieser Prototyp spiegelt die Funktionalität des Skills wider.
 
