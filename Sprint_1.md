@@ -27,5 +27,10 @@ Alexa: "Ein Gin-Tonic enthält: 50ml Gin und 150ml Tonic-Water."
 
 | User Story | Akzeptanzkriterien |
 | --- | --- |
-|Als User möchte ich vom Simple Barkeeper die Zutaten eines bestimmten Drinks abfragen können, um ihn mir zuzubereiten.|•	User sagt "Zutaten abfragen" wird vom SB nach dem Getränkenamen/Favoriten gefragt. •Je nach Auswahl erhält der User vom SB als Antwort eine Liste von Zutaten und zugehörigen Mengen.
-|
+|Als User möchte ich vom Simple Barkeeper die Zutaten eines bestimmten Drinks abfragen können, um ihn mir zuzubereiten.|•	User sagt "Zutaten abfragen" wird vom SB nach dem Getränkenamen/Favoriten gefragt. •Je nach Auswahl erhält der User vom SB als Antwort eine Liste von Zutaten und zugehörigen Mengen.|
+
+————- 
+
+# Umsetzung - UML
+
+— Bilder -
