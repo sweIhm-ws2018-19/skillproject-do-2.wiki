@@ -1,12 +1,10 @@
-# Sprintziel
+# Sprintplanning
 
-Das Ziel des Sprint 1 ist, einen lauffähigen Alexa-Skill zu kreieren, welcher die Funktionalität der Zutaten-Abfrage beinhaltet. Der Skill soll also, auf eine genaue Frage nach den Zutaten eines bestimmten Drinks, diese mit der zugehörigen Menge widergeben.
+Die Aufgaben des Sprint 1 umfassen eine Erstellung eines sehr primitiven, ersten, lauffähigen Skills, welcher die Grundfunktionalitäten des Skills teilweise widerspiegeln soll.
+Zur funktionalen Implementierung wurden die Begrüßung, Verabschiedung und das Abfragen von Zutaten eines Drinks ausgewählt. Die zugehörigen User-Stories wurden verteilt.
 
-**Beispiel:**
-
-User: "Alexa, was ist in einem Gin-Tonic enthalten?"
-Alexa: "Ein Gin-Tonic enthält: 50ml Gin und 150ml Tonic-Water."
-
+## Sprintziel
+Die Einführung des Skills an zugehörigem Endgerät, das Testen der zugehörigen Funktionalitäten, sowie das Erstellen der zugehörigen Sequenzdiagramme. 
 
 # Wesentliche User-Stories
 
@@ -29,6 +27,6 @@ Alexa: "Ein Gin-Tonic enthält: 50ml Gin und 150ml Tonic-Water."
 | --- | --- |
 |Als User möchte ich vom Simple Barkeeper die Zutaten eines bestimmten Drinks abfragen können, um ihn mir zuzubereiten.|• User sagt "Zutaten abfragen" wird vom SB nach dem Getränkenamen/Favoriten gefragt. <br><br> • Je nach Auswahl erhält der User vom SB als Antwort eine Liste von Zutaten und zugehörigen Mengen.
 
-# Umsetzung - UML
+# Umsetzung - Sequenzdiagramme
 
 — Bilder -
