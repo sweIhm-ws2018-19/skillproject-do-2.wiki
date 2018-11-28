@@ -27,6 +27,10 @@ Die Einführung des Skills an zugehörigem Endgerät, das Testen der zugehörige
 | --- | --- |
 |Als User möchte ich vom Simple Barkeeper die Zutaten eines bestimmten Drinks abfragen können, um ihn mir zuzubereiten.|• User sagt "Zutaten abfragen" wird vom SB nach dem Getränkenamen/Favoriten gefragt. <br><br> • Je nach Auswahl erhält der User vom SB als Antwort eine Liste von Zutaten und zugehörigen Mengen.
 
+[zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/17)
+
 # Umsetzung - Sequenzdiagramme
 
-— Bilder -
+- Bilder -
+
+[zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/44)
