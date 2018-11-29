@@ -30,15 +30,18 @@ Die Einführung des Skills an zugehörigem Endgerät, das Testen der zugehörige
 [zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/17)
 
 # Umsetzung
-## Sequenzdiagramm
-### Zutaten abfragen
+## Sequenzdiagramm - Zutaten abfragen
 
 ![Sequenzdiagramm - Zutaten abfragen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_1/Sequenzdiagramm.png)
 
 [zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/44)
+
+[zum zugehörigen Verzeichnis](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_1)
 
 ## Fachklassenmodell
 
 ![Fachklassenmodell](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_1/Fachklassen.png)
 
 [zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/18)
+
+[zum zugehörigen Verzeichnis](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_1)
