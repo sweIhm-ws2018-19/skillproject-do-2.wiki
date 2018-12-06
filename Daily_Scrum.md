@@ -62,3 +62,35 @@ Zusammenfassung 14.11.2018
 - Änderungen am Project/Product Backlog - Prio hinzugefügt
 - Kleine Änderungen an der Systemidee (Formulierung)
 - Einfügen des Logos zur Systemidee
+
+Zusammenfassung 15-19.11.2018
+- /
+
+Zusammenfassung 20.11.2018
+- Drinks hinzugefügt (JSON)
+- Maven Projectfiles angepasst
+- Dependencies eingegeben
+- Travis CI angebunden
+
+Zusammenfassung 22.11.2018
+- Testen 
+
+Zusammenfassung 23.11-3.12.2018
+- keine Informationen
+
+Zusammenfassung 4.12.2018
+- Drink löschen programmiert
+- Drink eingeben bearbeitet
+- Organisatorisches
+
+Zusammenfassung 5.12.2018
+- Weiterentwicklung Drink eingeben
+- Strukturveränderungen
+- Dialoge bearbeitet
+
+Zusammenfassung 6.12.2018
+- Planning-Meeting
+- Besprechung mit Fr. Prof. Socher
+- Entfernen der Funktionen "Drink löschen" und "Drink eingeben"
+- Hinzufügen der Funktion "Rezept abfragen" (+ User Story usw.)
+- Änderungen an Wiki, Issues, ...
