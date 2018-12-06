@@ -5,4 +5,3 @@
   * [Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-do-2/wiki/Sprint_2) 
   * [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-do-2/wiki/Sprint_2)
 * [Daily Scrum](https://github.com/sweIhm-ws2018-19/skillproject-do-2/wiki/Daily_Scrum)
-* [Werbung](https://github.com/sweIhm-ws2018-19/skillproject-do-2/wiki/Werbung)
