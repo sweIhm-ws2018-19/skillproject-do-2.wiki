@@ -4,13 +4,14 @@ Die Planung des Sprints musste innerhalb dessen, aufgrund von Komplikationen bzg
 Alexa ermöglicht keine Freitexteingabe, welche über ein Wort hinaus geht und versucht die Eingaben, welche sie annimmt, an die bereits gemappten Eingaben anzupassen.
 Da dies die Implementierung der Funktionen ["Drink eingeben"](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/23) und ["Drink löschen"](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/24) unmöglich macht, haben wir, nach Absprache mit Fr. Prof. Socher, eine Planänderung vorgenommen.
 Die genannten Funktionen sind nun nicht mehr für eine Implementierung vorgesehen und werden durch die Funktion ["Rezept abfragen"](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/58) ersetzt. 
-Durch den erheblichen Aufwand, welche diese Änderung mit sich zieht, wird das nächste Release sonst keine neuen Funktionalitäten enthalten. 
+Durch den erheblichen Aufwand, welche diese Änderung mit sich zieht, wird das nächste Release voraussichtlich keine neuen Funktionalitäten enthalten. 
 
 ## Sprintziel
-Die Implementierung der Funktion "Rezept abfragen", der Ausbau der Funktion "Hilfe verlangen", den kompletten Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel.
+Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel.
 
 # Wesentliche User-Stories
+- **Zutaten abfragen**
+
+## optional
 - **Rezept abfragen**
-
-
 - **Hilfe verlangen**
