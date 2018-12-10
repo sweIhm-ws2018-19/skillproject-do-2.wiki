@@ -7,7 +7,7 @@ Bei den Einschränkungen handelt es sich um "Drink eingeben" und somit auch "Dri
 
 
 ## Sprintziel
-Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel.
+Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel. <br> 
 Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/31) und [Zutaten abfragen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/27) implementiert und getestet.
 
 # Wesentliche User-Stories
