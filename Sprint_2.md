@@ -1,7 +1,14 @@
-Für ausführlichere Infos: [Ausführlichere Informationen](#A)
+[Ausführlichere Informationen](# Ausführlichere Informationen)
+
+# Sprintplanning
+Aufgrund von schwerwiegenden Problemen bzgl. der Freitexteingabe in Alexa, kam es zu Einschränkungen unseres Projekts und einer Umstrukturierung.<br>
+Nach Absprache mit Fr. Prof. Socher, haben wir uns entschieden, Änderungen an unserem Projekt vorzunehmen und damit Sprint 2 vorzeitig "abzubrechen". <br>
+Wir starten somit, mit veränderter Idee neu und werden bis zum offiziellen Ende des Sprint 2, einen funktionsfähigen Skill bieten, welcher die gleichen Funktionalitäten wie zuvor bietet.<br>
+Bei den Einschränkungen handelt es sich um "Drink eingeben" und somit auch "Drink löschen". Diese Funktionen werden durch "Rezept abfragen" ersetzt.<br>
 
 ## Sprintziel
 Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel.
+Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/31) und [Zutaten abfragen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/27) implementiert und getestet.
 
 # Wesentliche User-Stories
 - **Zutaten abfragen**
@@ -12,14 +19,6 @@ Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, I
 
 [zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/17)
 
-## optional
-- **Rezept abfragen**
-
-| User Story | Akzeptanzkriterien |
-| --- | --- |
-|Als User möchte ich das Rezept eines Drinks abfragen können. Das heißt die Zubereitungsschritte sollen einzeln aufgelistet werden und es soll die Möglichkeit geben zum vorherigen Schritt zurück zu gehen, sich den aktuellen Schritt wiederholen zu lassen oder mit dem nächsten Schritt fortzufahren.|• Der User ruft die Funktion per Ausruf „Rezept abfragen“ auf und wird vom SB nach dem gewünschten Drink gefragt. <br><br> •Ist der vom User genannte Drink vorhanden, gibt der SB den ersten Schritt zur Zubereitung des Drinks aus. Der User kann dann „wiederholen“, „weiter“ oder „zurück“ sagen.<br><br>•Sagt der User „wiederholen“ so wiederholt der SB den aktuellen Schritt.<br><br>•Sagt der User „weiter“, so fährt der SB mit dem nächsten Schritt fort. Wenn es keinen nächsten Schritt gibt, teilt Alexa dem User mit, dass der Drink jetzt fertig ist und kehrt zum Hauptmenü zurück.<br><br>•Sagt der User „zurück“ kehrt der SB zum vorherigen Schritt zurück und wiederholt ihn. Wenn es keinen vorherigen Schritt gibt, sagt der SB, dass der aktuelle Schritt der Erste ist und wiederholt ihn.<br><br>•Der User kann außerdem jederzeit „abbrechen“ sagen um zum Hauptmenü zurückzukehren.
-
-[zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/58)
 
 - **Hilfe verlangen**
 
@@ -33,7 +32,7 @@ Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, I
 
 ---
 
-# A
+# Ausführlichere Informationen
 
 ## Sprintplanning
 
