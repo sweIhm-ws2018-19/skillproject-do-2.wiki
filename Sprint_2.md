@@ -1,4 +1,4 @@
-Für ausführlichere Infos: [Ausführlichere Informationen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/wiki/Sprint_2/#A)
+Für ausführlichere Infos: [Ausführlichere Informationen](#A)
 
 ## Sprintziel
 Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel.
