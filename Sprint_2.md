@@ -1,10 +1,10 @@
-[Ausführlichere Informationen](# Ausführlichere Informationen)
-
 # Sprintplanning
 Aufgrund von schwerwiegenden Problemen bzgl. der Freitexteingabe in Alexa, kam es zu Einschränkungen unseres Projekts und einer Umstrukturierung.<br>
 Nach Absprache mit Fr. Prof. Socher, haben wir uns entschieden, Änderungen an unserem Projekt vorzunehmen und damit Sprint 2 vorzeitig "abzubrechen". <br>
 Wir starten somit, mit veränderter Idee neu und werden bis zum offiziellen Ende des Sprint 2, einen funktionsfähigen Skill bieten, welcher die gleichen Funktionalitäten wie zuvor bietet.<br>
-Bei den Einschränkungen handelt es sich um "Drink eingeben" und somit auch "Drink löschen". Diese Funktionen werden durch "Rezept abfragen" ersetzt.<br>
+Bei den Einschränkungen handelt es sich um "Drink eingeben" und somit auch "Drink löschen". Diese Funktionen werden durch "Rezept abfragen" ersetzt.<br><br>
+[Ausführlichere Informationen](#Informationen)
+
 
 ## Sprintziel
 Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel.
@@ -32,7 +32,7 @@ Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018
 
 ---
 
-# Ausführlichere Informationen
+# Informationen
 
 ## Sprintplanning
 
