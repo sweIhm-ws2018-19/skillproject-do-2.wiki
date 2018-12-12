@@ -1,13 +1,13 @@
 Inhaltsverzeichnis
 
-1. [Sprintplanning](#Sprintplanning)
-2. [Sprintziel](##Sprintziel)
+1. [Sprintplanning](#Sprintplanning) :thought_balloon:
+2. [Sprintziel](##Sprintziel) :dart:
 3. [User-Stories](#Wesentliche+User-Stories) :memo:
 4. [Diagramme](#Diagramme) :chart_with_upwards_trend:
 
 # Sprintplanning
 Aufgrund von schwerwiegenden Problemen bzgl. der Freitexteingabe in Alexa, kam es zu Einschränkungen unseres Projekts und einer Umstrukturierung.<br>
-Nach Absprache mit Fr. Prof. Socher, haben wir uns entschieden, Änderungen an unserem Projekt vorzunehmen und damit Sprint 2 vorzeitig "abzubrechen". <br>
+Nach Absprache mit Fr. Prof. Socher, haben wir uns entschieden, Änderungen an unserem Projekt vorzunehmen und damit Sprint 2 vorzeitig "abzubrechen". <br> 
 Wir starten somit, mit veränderter Idee neu und werden bis zum offiziellen Ende des Sprint 2, einen funktionsfähigen Skill bieten, welcher die gleichen Funktionalitäten wie zuvor bietet.<br>
 Bei den Einschränkungen handelt es sich um "Drink eingeben" und somit auch "Drink löschen". Diese Funktionen werden durch "Rezept abfragen" ersetzt.<br><br>
 [Ausführlichere Informationen](#Informationen)
