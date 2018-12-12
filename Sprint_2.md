@@ -1,3 +1,10 @@
+Inhaltsverzeichnis
+
+1. [Sprintplanning](#Sprintplanning)
+2. [Sprintziel](##Sprintziel)
+3. [User-Stories](#Wesentliche_User-Stories)
+4. [Diagramme](#Diagramme)
+
 # Sprintplanning
 Aufgrund von schwerwiegenden Problemen bzgl. der Freitexteingabe in Alexa, kam es zu Einschränkungen unseres Projekts und einer Umstrukturierung.<br>
 Nach Absprache mit Fr. Prof. Socher, haben wir uns entschieden, Änderungen an unserem Projekt vorzunehmen und damit Sprint 2 vorzeitig "abzubrechen". <br>
