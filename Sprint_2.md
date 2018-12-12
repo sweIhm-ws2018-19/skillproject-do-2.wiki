@@ -27,3 +27,11 @@ Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018
 |Als User möchte ich vom Simple Barkeeper erfahren, welche Optionen mir zur Verfügung stehen um ihn richtig verwenden zu können. Bei genauerer nachfrage soll ein Beispiel aufgeführt werden.|• User sagt "Hilfe" und der SB erklärt ihm kurz alle Punkte des Hauptmenüs. <br><br> • User sagt „Hilfe“ + Funktionsname (z.B. „Hilfe Favoriten abfragen“) und der SB führt dem User ein Beispiel zur gewünschten Funktion auf.
 
 [zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/31)
+
+
+# Diagramme
+## Fachklassendiagramm
+![Klassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_2/Klassendiagramm.png)
+
+## Sequenzdiagramm
+![Sequenzdiagramm - Zutaten abfragen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_2/SequenzdiagrammZutatenAbfragen.png)
