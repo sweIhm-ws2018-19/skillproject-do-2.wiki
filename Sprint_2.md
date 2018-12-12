@@ -10,6 +10,8 @@ Bei den Einschränkungen handelt es sich um "Drink eingeben" und somit auch "Dri
 Der komplette Umbau der inneren Struktur, sowie die Anpassung aller Diagramme, Issues und des Wikis definieren das neue Sprintziel. <br> 
 Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/31) und [Zutaten abfragen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/27) implementiert und getestet.
 
+<br><br>
+<br><br>
 # Wesentliche User-Stories
 - **Zutaten abfragen**
 
@@ -28,10 +30,11 @@ Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018
 
 [zugehöriges Issue](https://github.com/sweIhm-ws2018-19/skillproject-do-2/issues/31)
 
-
+<br><br>
+<br><br>
 # Diagramme
 ## Fachklassendiagramm
 ![Klassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_2/Klassendiagramm.png)
 
-## Sequenzdiagramm
+## Sequenzdiagramm - Zutaten abfragen
 ![Sequenzdiagramm - Zutaten abfragen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_2/SequenzdiagrammZutatenAbfragen.png)
