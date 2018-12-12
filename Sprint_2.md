@@ -2,8 +2,8 @@ Inhaltsverzeichnis
 
 1. [Sprintplanning](#Sprintplanning)
 2. [Sprintziel](##Sprintziel)
-3. [User-Stories](#Wesentliche+User-Stories)
-4. [Diagramme](#Diagramme)
+3. [User-Stories](#Wesentliche+User-Stories) :memo:
+4. [Diagramme](#Diagramme) :chart_with_upwards_trend:
 
 # Sprintplanning
 Aufgrund von schwerwiegenden Problemen bzgl. der Freitexteingabe in Alexa, kam es zu Einschränkungen unseres Projekts und einer Umstrukturierung.<br>
@@ -42,8 +42,8 @@ Es werden Die Funktionalität [Hilfe verlangen](https://github.com/sweIhm-ws2018
 # Diagramme
 ## Fachklassendiagramm
 ![Klassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_2/Klassendiagramm.png)
-
+<br><br><br><br>
 ## Sequenzdiagramm - Zutaten abfragen
 ![Sequenzdiagramm - Zutaten abfragen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_2/SequenzdiagrammZutatenAbfragen.png)
-
+<br><br>
 [Verzeichnis der Diagramme](https://github.com/sweIhm-ws2018-19/skillproject-do-2/tree/master/Alexa-Skill/Sprint_2)
