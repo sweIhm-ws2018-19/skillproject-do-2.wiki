@@ -2,7 +2,7 @@ Inhaltsverzeichnis
 
 1. [Sprintplanning](#Sprintplanning)
 2. [Sprintziel](##Sprintziel)
-3. [User-Stories](#Wesentliche_User-Stories)
+3. [User-Stories](#Wesentliche%sUser-Stories)
 4. [Diagramme](#Diagramme)
 
 # Sprintplanning
