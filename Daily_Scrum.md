@@ -94,3 +94,18 @@ Zusammenfassung 6.12.2018
 - Entfernen der Funktionen "Drink löschen" und "Drink eingeben"
 - Hinzufügen der Funktion "Rezept abfragen" (+ User Story usw.)
 - Änderungen an Wiki, Issues, ...
+
+Zusammenfassung 7.12-12.12.2018
+- Umbau der inneren Struktur
+- Überarbeitung der Dialoge
+- Neuer Aufbau der Funktionen 
+- Änderung aller Diagramme
+- Änderung der User-Stories
+- Änderungen an Wiki, etc.
+- Reviewing
+- Vorbereitungen für Sprint 3
+
+Zusammenfassung 13.12.2018
+- Release 2.0
+- Issue-Handling
+- Sprint Review
