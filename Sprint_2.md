@@ -2,7 +2,7 @@ Inhaltsverzeichnis
 
 1. [Sprintplanning](#Sprintplanning) :thought_balloon:
 2. [Sprintziel](##Sprintziel) :dart:
-3. [User-Stories](#Wesentliche+User-Stories) :memo:
+3. [User-Stories](#Wesentliche-User-Stories) :memo:
 4. [Diagramme](#Diagramme) :chart_with_upwards_trend:
 
 # Sprintplanning
