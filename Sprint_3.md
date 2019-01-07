@@ -77,3 +77,7 @@ Des Weiteren der Umbau des Wikis und die Erstellung von Github Pages.
 ## Fachklassendiagramm
 
 ![Fachklassendiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_3/Klassendiagramm.png)
+
+## Anwendungsfalldiagramm
+
+![Anwendungsfalldiagramm](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_3/Anwendungsfall.png)
