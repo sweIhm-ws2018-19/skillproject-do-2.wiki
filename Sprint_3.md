@@ -60,11 +60,11 @@ Des Weiteren der Umbau des Wikis und die Erstellung von Github Pages.
 
 **Favorit festlegen**
 
-![Favorit festlegen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_3/SequenzdiagrammFavoritFestlegen.png)
+![Favorit festlegen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_3/SetFavourite.png)
 <br><br>
 **Favorit abrufen**
 
-![Favorit abrufen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_3/SequenzdiagrammFavoritAbrufen.png)
+![Favorit abrufen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_3/GetFavourite.png)
 <br><br>
 **Drink vorschlagen**
 
@@ -72,7 +72,7 @@ Des Weiteren der Umbau des Wikis und die Erstellung von Github Pages.
 <br><br>
 **Rezept abfragen**
 
-![Rezept abfragen](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-do-2/master/Alexa-Skill/Sprint_3/SequenzdiagrammRezeptAbfragen.png)
+![Rezept abfragen](https://github.com/sweIhm-ws2018-19/skillproject-do-2/blob/master/Alexa-Skill/Sprint_3/RezeptAbfragen.png)
 
 ## Fachklassendiagramm
 
